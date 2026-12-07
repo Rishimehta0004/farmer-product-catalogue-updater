@@ -86,4 +86,4 @@ This project is intended to be published as a small standalone Python repository
 
 To run a clone, copy the two workbooks into the project folder locally (they remain untracked), create the virtual environment, install dependencies, and run the command above.
 
-Suggested repository name: `farmer-product-catalogue-updater`. Publish it under the GitHub account `Rishimehta0004` by creating a repository with that name on GitHub, then follow GitHub's instructions to add its repository URL as the `origin` remote and push the `main` branch. Do not use the profile URL itself as the Git remote; the remote must be a repository URL, for example `https://github.com/Rishimehta0004/farmer-product-catalogue-updater.git`.
+The source code, tests, and this documentation are published at [github.com/Rishimehta0004/farmer-product-catalogue-updater](https://github.com/Rishimehta0004/farmer-product-catalogue-updater). The Excel inputs and generated workbooks are excluded from the public repository; distribute the updated workbook and matching report separately through the assignment submission channel.
