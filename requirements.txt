@@ -1,0 +1,2 @@
+openpyxl>=3.1,<4
+rapidfuzz>=3.0,<4

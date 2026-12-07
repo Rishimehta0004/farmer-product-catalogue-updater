@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+output/
+.DS_Store
+
+# Keep source spreadsheets, exports, and manual mappings out of GitHub.
+*.xls
+*.xlsx
+confirmed_matches.csv
